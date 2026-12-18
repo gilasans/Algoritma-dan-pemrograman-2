@@ -1,0 +1,7 @@
+251011400748|Muhammad Saifullah|100|A
+2401001|Andi Pratama|88|A
+2401002|Siti Rahma|72|B
+2401003|Dedi Kurniawan|35|E
+457318219|nina|100|A
+263428991|mina|80|B
+winda|88|89|A
